@@ -162,3 +162,10 @@ textarea {
         transform: rotate(1turn);
     }
 }
+body { background: #eef4ef; color: #152c25; }
+main { max-width: 1050px; margin: auto; }
+.container { padding: 0; }
+.text-box { flex: 1 1 280px; width: auto; min-width: 0; text-align: left; }
+textarea { box-sizing: border-box; width: 100%; border: 1px solid #b3c2ba; border-radius: 6px; margin-top: 12px; font: inherit; resize: vertical; }
+.submit-button, .submit-button:disabled { background: #205c45; }
+@media (max-width:768px) {.text-box {width:auto;}}
